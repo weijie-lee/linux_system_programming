@@ -1,0 +1,28 @@
+# Compiled binaries
+*.o
+*.out
+*.so
+*.a
+
+# Binary files (no extension) - section-specific
+# We rely on `make clean` for these
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Debug
+core
+core.*
+vgcore.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+/tmp_*
+*.log
